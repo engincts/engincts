@@ -38,8 +38,9 @@ My part: the data pipeline, the RAG system and observability.
 | [Finside-AI](https://github.com/engincts/Finside-AI) | Credit decision support from audit reports: multi-model structured outputs, map-reduce over long documents and a LangGraph multi-agent pipeline with grounding. |
 | [tutorial-bot](https://github.com/engincts/tutorial-bot) | Adaptive tutoring assistant with hybrid RAG (pgvector + trigram, RRF), knowledge tracing, hallucination checks and SSE streaming. |
 | [ImageClassifier-mlnet](https://github.com/engincts/ImageClassifier-mlnet) | Invoice brand classifier with ML.NET transfer learning (92.5% micro accuracy), served by an ASP.NET Core API. |
+| [drug-consumption-prediction](https://github.com/engincts/drug-consumption-prediction) | Team project predicting substance use risk for 18 substances from personality and demographic data (UCI dataset): Ridge Classifier tuned with Bayesian optimization, class imbalance and feature effect analysis, up to 0.87 accuracy on caffeine and heroin. |
 
-More: [whisper-service](https://github.com/engincts/whisper-service) · [speaker-diarization-service](https://github.com/engincts/speaker-diarization-service) · [drug-consumption-prediction](https://github.com/engincts/drug-consumption-prediction)
+More: [whisper-service](https://github.com/engincts/whisper-service) · [speaker-diarization-service](https://github.com/engincts/speaker-diarization-service)
 
 ### Currently learning
 
@@ -79,6 +80,7 @@ Benim kısmım: veri pipeline'ı, RAG sistemi ve gözlemlenebilirlik.
 - [Finside-AI](https://github.com/engincts/Finside-AI): Bağımsız denetim raporlarından kredi karar desteği; çoklu model yapılandırılmış çıktı, uzun belgelerde map-reduce ve grounding'li LangGraph multi-agent pipeline.
 - [tutorial-bot](https://github.com/engincts/tutorial-bot): Hibrit RAG (pgvector + trigram, RRF), bilgi takibi, halüsinasyon kontrolü ve SSE streaming içeren adaptif öğrenci asistanı.
 - [ImageClassifier-mlnet](https://github.com/engincts/ImageClassifier-mlnet): ML.NET transfer learning ile fatura marka sınıflandırıcı (%92,5 micro accuracy), ASP.NET Core API ile sunuluyor.
+- [drug-consumption-prediction](https://github.com/engincts/drug-consumption-prediction): Kişilik ve demografik verilerden 18 madde için kullanım riski tahmini yapan ekip projesi (UCI veri seti); Bayesian optimizasyonla ayarlanmış Ridge Classifier, sınıf dengesizliği ve özellik etkisi analizi, kafein ve eroinde 0,87'ye varan doğruluk.
 
 ### Şu an öğrendiklerim
 
