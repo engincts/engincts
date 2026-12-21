@@ -2,6 +2,8 @@
 
 🇬🇧 English · [🇹🇷 Türkçe](#-türkçe)
 
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Engincts-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Engincts) [![Kaggle](https://img.shields.io/badge/Kaggle-enginetinta-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/enginetinta)
+
 AI engineer based in Istanbul. I work as an Assistant Specialist in AI at a bank, where I build LLM-powered services and the platform they run on.
 I like taking AI from a notebook to a reliable service: clean APIs, evaluation, observability and deployment.
 
