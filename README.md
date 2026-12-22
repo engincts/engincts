@@ -2,7 +2,7 @@
 
 🇬🇧 English · [🇹🇷 Türkçe](#-türkçe)
 
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Engincts-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Engincts) [![Kaggle](https://img.shields.io/badge/Kaggle-enginetinta-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/enginetinta)
+[![Website](https://img.shields.io/badge/Website-engincts.vercel.app-111827?logo=vercel&logoColor=white)](https://engincts.vercel.app) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Engincts-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Engincts) [![Kaggle](https://img.shields.io/badge/Kaggle-enginetinta-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/enginetinta)
 
 AI engineer based in Istanbul. I work as an Assistant Specialist in AI at a bank, where I build LLM-powered services and the platform they run on.
 I like taking AI from a notebook to a reliable service: clean APIs, evaluation, observability and deployment.
@@ -46,7 +46,7 @@ More: [whisper-service](https://github.com/engincts/whisper-service) · [speaker
 
 ### Currently learning
 
-LLM evaluation, agents and context engineering, and fine-tuning (LoRA / QLoRA). Next up: an agentic RAG demo on Hugging Face Spaces.
+LLM evaluation, agents and context engineering, and fine-tuning (LoRA / QLoRA). Next up: an agentic RAG demo on Hugging Face Spaces. I write about what I learn on [my blog](https://engincts.vercel.app/blog/).
 
 ### Education
 
@@ -86,7 +86,7 @@ Benim kısmım: veri pipeline'ı, RAG sistemi ve gözlemlenebilirlik.
 
 ### Şu an öğrendiklerim
 
-LLM değerlendirmesi, agent'lar ve context engineering, fine-tuning (LoRA / QLoRA). Sıradaki adım: Hugging Face Spaces üzerinde agentic bir RAG demosu.
+LLM değerlendirmesi, agent'lar ve context engineering, fine-tuning (LoRA / QLoRA). Sıradaki adım: Hugging Face Spaces üzerinde agentic bir RAG demosu. Öğrendiklerimi [blogumda](https://engincts.vercel.app/blog/) yazıyorum.
 
 ### Eğitim
 
